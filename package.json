@@ -1,0 +1,21 @@
+{
+  "name": "website-automation-agent",
+  "version": "2.0.0",
+  "description": "AI-powered browser automation agent: give it a URL + a plain-English task, the LLM drives a real browser through typed tools until the task is done.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.12.0",
+    "dotenv": "^17.4.2",
+    "openai": "^6.44.0",
+    "playwright": "^1.61.1",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
